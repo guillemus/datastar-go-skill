@@ -1,0 +1,26 @@
+{
+  "skill_name": "datastar-go",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm building a small Go app with Datastar. Make a minimal create-user flow with a form, a submit action, backend validation, and a UI update that shows success without turning this into a SPA.",
+      "expected_output": "Idiomatic Go + Datastar implementation that uses backend-driven updates, validates on the server, and keeps frontend expressions simple.",
+      "files": [],
+      "expectations": []
+    },
+    {
+      "id": 2,
+      "prompt": "My Datastar UI is not updating. The Go handler streams SSE, but the page never changes. Help me debug the likely causes in the right order and show the smallest fix. Assume the app uses datastar-go.",
+      "expected_output": "A root-cause-oriented debugging flow covering content type, SSE formatting, IDs, signal names, and minimal corrective code.",
+      "files": [],
+      "expectations": []
+    },
+    {
+      "id": 3,
+      "prompt": "Refactor this idea into a more idiomatic Datastar shape: a page keeps most app state in frontend signals, has long async JavaScript inside data-on handlers, and tries to mimic React-style client state management. I want the Datastar way in Go.",
+      "expected_output": "A cleaner backend-driven architecture with smaller signals, simpler expressions, and a Go-oriented Datastar implementation strategy.",
+      "files": [],
+      "expectations": []
+    }
+  ]
+}
